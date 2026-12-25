@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "routes": [
+    {
+      "src": "/f2c-sw.js",
+      "headers": {
+        "Service-Worker-Allowed": "/",
+        "Content-Type": "application/javascript; charset=utf-8",
+        "Cache-Control": "public, max-age=0, must-revalidate"
+      },
+      "dest": "/f2c-sw.js"
+    },
+    {
+      "src": "/framerusercontent.com/(.*)",
+      "dest": "/assets/framerusercontent.com/$1"
+    },
+    {
+      "src": "/app.framerstatic.com/(.*)",
+      "dest": "/assets/app.framerstatic.com/$1"
+    },
+    {
+      "src": "/fonts.gstatic.com/(.*)",
+      "dest": "/assets/fonts.gstatic.com/$1"
+    },
+    {
+      "src": "/framer.com/(.*)",
+      "dest": "/assets/framer.com/$1"
+    },
+    {
+      "src": "/api.framer.com/(.*)",
+      "dest": "/assets/api.framer.com/$1"
+    },
+    {
+      "src": "/events.framer.com/(.*)",
+      "dest": "/assets/events.framer.com/$1"
+    },
+    {
+      "src": "/(.*\\.(?:woff2|woff|ttf|otf))",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/(.*\\.(?:mjs|js))",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Content-Type": "application/javascript; charset=utf-8"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

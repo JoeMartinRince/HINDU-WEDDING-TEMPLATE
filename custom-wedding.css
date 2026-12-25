@@ -1,0 +1,402 @@
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('assets/fonts/Amiri-Regular.woff2') format('woff2');
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;600;700&display=swap');
+
+/* Hide unrequested sections (Location, Hotels, Gifts, FAQ) */
+body #location, body #hotels, body #faq,
+body .framer-lHtsc #location, body .framer-lHtsc #hotels, body .framer-lHtsc #faq,
+body .framer-lHtsc .framer-1m0l8v5, body .framer-lHtsc .framer-16mnqzp, body .framer-lHtsc .framer-9jyqcy,
+body [data-framer-name="Location + Hotels"],
+body [data-framer-name="Gifts"],
+body [data-framer-name="FAQ "] {
+  display: none !important;
+}
+
+/* Hide nav links pointing to removed sections */
+a[href*="#location"],
+a[href*="#hotels"],
+a[href*="#faq"],
+a[href*="#rsvp"] {
+  display: none !important;
+}
+
+/* Hide extra unused timeline items in Wedding Celebration */
+.framer-cnhmst, .framer-1hpmbch, .framer-1vzjmxp {
+  display: none !important;
+}
+
+/* Hide empty gallery captions/years on story cards */
+#our-story .framer-9pe5Z .framer-n9jnat:empty,
+#our-story .framer-9pe5Z p:empty {
+  display: none !important;
+}
+
+/* Keep couple hero photo centered with faces visible */
+[data-framer-name="Hero"] .framer-e2rs1v img {
+  object-position: center 22% !important;
+}
+
+/* Keep bride photo uncropped */
+[data-framer-name="Couple"] img[alt*="Bride"] {
+  object-fit: contain !important;
+}
+
+/* Arabic Bismillah */
+.bismillah-wrapper {
+  text-align: center;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0;
+  width: 100%;
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  overflow: visible !important;
+}
+.bismillah-wrapper .bismillah-text {
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', serif !important;
+  font-size: clamp(1.65rem, 4.2vw, 2.75rem) !important;
+  font-weight: 400 !important;
+  line-height: 2.1 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1 !important;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200));
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  text-align: center !important;
+  white-space: normal !important;
+  margin: 0 auto !important;
+  padding: 0 0.5rem !important;
+}
+
+/* Invitation & Parents */
+.wedding-invitation-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+}
+.invitation-welcome {
+  text-align: center;
+  max-width: 540px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.parents-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+.parents-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 1;
+  min-width: 210px;
+  max-width: 280px;
+}
+.parents-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.72;
+  margin: 0;
+  text-align: center;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200)) !important;
+  --framer-text-color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200));
+}
+.parents-names {
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+  line-height: 1.45;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200)) !important;
+  --framer-text-color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200));
+}
+.parents-divider {
+  width: 1px;
+  height: 52px;
+  background: rgba(255, 238, 200, 0.3);
+  flex-shrink: 0;
+}
+@media (max-width: 540px) {
+  .parents-section { flex-direction: column; gap: 1rem; }
+  .parents-divider { width: 64px; height: 1px; }
+}
+
+/* Google Maps buttons */
+.ww-maps-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding: 0.65rem 1.3rem;
+  border: 1px solid rgba(255, 238, 200, 0.65);
+  border-radius: 2px;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200));
+  background: transparent;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+  width: fit-content;
+}
+.ww-maps-btn:hover {
+  background: rgba(255, 238, 200, 0.12);
+  border-color: rgba(255, 238, 200, 1);
+}
+
+/* Hide unrequested 3rd event (Farewell Brunch) */
+body .framer-lHtsc .framer-1384hax,
+body .framer-lHtsc .framer-1az8qdk,
+body [data-framer-name="Farewell Brunch"] {
+  display: none !important;
+}
+
+/* ── A Beautiful Beginning heading responsive fix ────────────── */
+body .framer-lHtsc .framer-14lt87i {
+  padding: 0 24px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+body .framer-lHtsc .framer-eyo075 {
+  white-space: normal !important;
+  overflow: visible !important;
+  width: 100% !important;
+  max-width: min(1160px, 100%) !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+
+body .framer-lHtsc .framer-eyo075 h2 {
+  font-family: "Instrument Serif", "Instrument Serif Placeholder", serif !important;
+  font-size: clamp(2.85rem, 6.8vw, 6.25rem) !important;
+  --framer-font-size: clamp(2.85rem, 6.8vw, 6.25rem) !important;
+  line-height: 1.05 !important;
+  letter-spacing: -0.02em !important;
+  text-align: center !important;
+  white-space: normal !important;
+  overflow-wrap: break-word !important;
+  word-break: normal !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+}
+
+
+/* ── Evermoon Weddings Footer ────────────────────────────────── */
+.evermoon-footer {
+  background-color: var(--token-c1dc7c21-fb1b-4e6d-a651-986f96a49794, #4a482c);
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, #ffeec8);
+  border-top: 1px solid rgba(255, 238, 200, 0.16);
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4rem 2rem 2.75rem;
+  font-family: "Inter", "Inter Placeholder", sans-serif;
+}
+
+.evermoon-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.evermoon-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  opacity: 0.45;
+}
+
+.evermoon-line {
+  height: 1px;
+  flex: 1;
+  max-width: 140px;
+  background: rgba(255, 238, 200, 0.55);
+}
+
+.evermoon-diamond {
+  font-size: 0.65rem;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, #ffeec8);
+}
+
+.evermoon-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2.5rem 4rem;
+}
+
+.evermoon-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.evermoon-tagline {
+  margin: 0;
+  font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+  font-style: italic;
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  letter-spacing: 0.01em;
+  color: rgba(255, 238, 200, 0.8);
+}
+
+.evermoon-title {
+  margin: 0;
+  font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, #ffeec8);
+}
+
+.evermoon-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.evermoon-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: rgba(255, 238, 200, 0.88);
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.evermoon-link:hover {
+  color: var(--token-cf5a379a-ee78-45b6-8c6b-f556795a0fae, #fbe78a);
+  transform: translateX(3px);
+}
+
+.evermoon-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  opacity: 0.82;
+}
+
+.evermoon-closing {
+  border-top: 1px solid rgba(255, 238, 200, 0.14);
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.evermoon-closing p {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 238, 200, 0.65);
+}
+
+@media (max-width: 810px) {
+  .evermoon-footer {
+    padding: 3.25rem 1.5rem 2.25rem;
+  }
+  .evermoon-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+  .evermoon-brand {
+    align-items: center;
+  }
+  .evermoon-contact {
+    align-items: center;
+  }
+  .evermoon-item {
+    justify-content: center;
+    text-align: center;
+    word-break: break-word;
+  }
+  .evermoon-link:hover {
+    transform: none;
+  }
+}
+
+/* Hide floating music play/pause button */
+body .framer-10zdpdp,
+body [data-framer-name="Music"],
+body .framer-17406j1-container {
+  display: none !important;
+}
+
+
+/* Ensure no RSVP links or sections appear */
+#rsvp, .framer-s0tgkz, .framer-165am0e-container, a[href*="#rsvp"] {
+  display: none !important;
+}
+
+/* Minimal floating background music control */
+.ww-music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  width: 48px;
+  height: 48px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  color: #8a8756;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 0.3s ease, transform 0.3s ease, color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ww-music-btn.is-visible {
+  opacity: 0.9;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.ww-music-btn:hover {
+  opacity: 1;
+  color: #6e6b3f;
+}
+
+.ww-music-btn:focus-visible {
+  outline: 1px solid rgba(138, 135, 86, 0.55);
+  outline-offset: 2px;
+}
+

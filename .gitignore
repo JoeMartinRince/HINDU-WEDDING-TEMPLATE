@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Local Environment & Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Vercel
+.vercel
+
+# Temporary testing & audit files
+test_*.js
+inspect_*.js
+audit_*.js
+verify_*.js
+*.ps1
+orig_view_*.png
+test_*.png
+view_*.png
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
