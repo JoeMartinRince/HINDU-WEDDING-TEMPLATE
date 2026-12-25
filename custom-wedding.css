@@ -1,13 +1,4 @@
-@font-face {
-  font-family: 'Amiri';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('assets/fonts/Amiri-Regular.woff2') format('woff2');
-}
-
-
-@import url('https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap');
 
 /* Hide unrequested sections (Location, Hotels, Gifts, FAQ) */
 body #location, body #hotels, body #faq,
@@ -48,28 +39,25 @@ a[href*="#rsvp"] {
   object-fit: contain !important;
 }
 
-/* Arabic Bismillah */
+/* Auspicious Sanskrit invocation (keeps .bismillah-* class names for compatibility) */
 .bismillah-wrapper {
   text-align: center;
   margin-bottom: 0.75rem;
   padding: 0.5rem 0;
   width: 100%;
-  direction: rtl !important;
-  unicode-bidi: isolate !important;
+  direction: ltr !important;
   overflow: visible !important;
 }
 .bismillah-wrapper .bismillah-text {
-  font-family: 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', serif !important;
-  font-size: clamp(1.65rem, 4.2vw, 2.75rem) !important;
+  font-family: 'Noto Serif Devanagari', 'Instrument Serif', Georgia, serif !important;
+  font-size: clamp(1.45rem, 3.6vw, 2.35rem) !important;
   font-weight: 400 !important;
-  line-height: 2.1 !important;
-  letter-spacing: 0 !important;
+  line-height: 1.65 !important;
+  letter-spacing: 0.03em !important;
   word-spacing: normal !important;
   text-transform: none !important;
-  font-feature-settings: "kern" 1, "liga" 1, "calt" 1 !important;
   color: var(--token-d3455fdd-5fe5-47b3-9dcd-bfd84209dd4e, rgb(255, 238, 200));
-  direction: rtl !important;
-  unicode-bidi: isolate !important;
+  direction: ltr !important;
   text-align: center !important;
   white-space: normal !important;
   margin: 0 auto !important;
